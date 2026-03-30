@@ -1,6 +1,6 @@
 module gotutorial
 
-go 1.22.5
+go 1.25.0
 
 require (
 	github.com/Masterminds/semver/v3 v3.2.1
@@ -44,11 +44,11 @@ require (
 	github.com/zmap/zcrypto v0.0.0-20231106212110-94c8f62efae4
 	go.uber.org/multierr v1.11.0
 	golang.org/x/exp v0.0.0-20231110203233-9a3e6036ecaa
-	golang.org/x/image v0.14.0
+	golang.org/x/image v0.38.0
 	golang.org/x/oauth2 v0.14.0
-	golang.org/x/sync v0.5.0
-	golang.org/x/sys v0.30.0
-	golang.org/x/text v0.14.0
+	golang.org/x/sync v0.20.0
+	golang.org/x/sys v0.41.0
+	golang.org/x/text v0.35.0
 	google.golang.org/grpc v1.57.0
 	gopkg.in/corvus-ch/zbase32.v1 v1.0.0
 	gopkg.in/yaml.v3 v3.0.1
@@ -176,8 +176,8 @@ require (
 	github.com/yuin/goldmark-emoji v1.0.1 // indirect
 	github.com/yusufpapurcu/wmi v1.2.3 // indirect
 	github.com/zmap/rc2 v0.0.0-20190804163417-abaa70531248 // indirect
-	golang.org/x/crypto v0.15.0
-	golang.org/x/mod v0.14.0 // indirect
-	golang.org/x/net v0.18.0
-	golang.org/x/tools v0.15.0 // indirect
+	golang.org/x/crypto v0.48.0
+	golang.org/x/mod v0.33.0 // indirect
+	golang.org/x/net v0.50.0
+	golang.org/x/tools v0.42.0 // indirect
 )
